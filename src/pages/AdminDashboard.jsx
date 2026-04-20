@@ -631,7 +631,7 @@ export default function AdminDashboard() {
                           <td className="py-3 text-xs font-semibold text-gray-500 truncate max-w-[100px]">{item.userName}</td>
                           <td className="py-3 flex items-center gap-2">
                             <img
-                              src={`http://localhost:5000${item.image}`}
+                              src={`${import.meta.env.VITE_API_URL}${item.image}`}
                               alt={item.name}
                               className="w-8 h-8 object-fit rounded shadow-sm"
                             />
@@ -673,7 +673,7 @@ export default function AdminDashboard() {
                           <td className="py-3 text-xs font-semibold text-gray-500 truncate max-w-[100px]">{item.userName}</td>
                           <td className="py-3 flex items-center gap-2">
                             <img
-                              src={`http://localhost:5000${item.image}`}
+                              src={`${import.meta.env.VITE_API_URL}${item.image}`}
                               alt={item.name}
                               className="w-8 h-8 object-fit rounded shadow-sm"
                             />
